@@ -1,0 +1,89 @@
+* {
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fa; /* Fallback color */
+    padding: 20px;
+    background-image: url('WhatsApp\ Image\ 2025-08-20\ at\ 14.39.21_6512d337.jpg');
+    background-size: cover; /* Ensures image covers entire body */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents image repetition */
+    background-attachment: fixed; /* Keeps image fixed during scroll */
+    min-height:100vh;
+}
+
+.navbar {
+    background-color: rgb(16, 140, 140); /* Fixed aqua color */
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.nav-content h1 {
+    margin: 0;
+    /* font-size: 1.2em; */
+    font-weight: bold;
+    color: rgb(255, 255, 255); /* Black text for contrast on aqua background */
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    /* background-color: rgb(4, 88, 88); */
+    border: 1px solid rgb(0, 118, 228);
+    border-radius:50%;
+}
+
+.container .link-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container h2 {
+    text-align: center;
+}
+
+.container p{
+    background-color: rgb(4, 112, 101);
+}
+.container button {
+    background-color: rgb(0, 140, 255);
+    color: rgb(255, 255, 255);
+    size: 20px;
+    border: none;
+
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+.footer {
+    height: auto;
+    width: auto;
+    background-color: rgb(5, 84, 84);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding:10px;
+}
